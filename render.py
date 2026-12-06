@@ -110,10 +110,10 @@ GRID = [
     ("FRI 4 DEC", "LEBANON", "Grenade wounds 3 soldiers",
      "Blast hits army patrol at Beirut airport. WHY: Hezbollah protests test the army.",
      "REPORT"),
-    ("FRI 4 DEC", "GAZA", "Rain floods refugee tents",
+    ("WED 2 DEC", "GAZA", "Rain floods refugee tents",
      "Downpours swamp shelters across the Strip. WHY: winter hits a displaced population.",
      "REPORT"),
-    ("FRI 4 DEC", "SPORT", "Hakimi & Chawinga honoured",
+    ("WED 2 DEC", "SPORT", "Hakimi & Chawinga honoured",
      "Named Africa's footballers of the year. WHY: a first for both winners' nations.",
      "REPORT"),
     ("FRI 4 DEC", "UKRAINE", "Moscow: 900+ drones downed",
@@ -310,7 +310,7 @@ def draw_today(d):
 def draw_world(d):
     d.rectangle([0, 502, W, 668], fill=PALE2)
     d.text((22, 508), "WHERE IT HAPPENED", font=fnt(XB, 14), fill=NAVY)
-    d.text((W - 22, 508), "12 PLACES  •  6 DECEMBER + SAT / FRI REPORTS",
+    d.text((W - 22, 508), "12 PLACES  •  SUN 6 DEC + EARLIER DAYS",
            font=fnt(XB, 11), fill=NAVY2, anchor="ra")
     box = (22, 528, W - 22, 624)
     d.rectangle(box, fill=(226, 233, 240), outline=RULE)
@@ -366,13 +366,13 @@ def draw_bottom(d):
            "ALSO SAT 5 DEC:  UAE hosts Greece PM  •  King Philippe ends Lebanon visit  •  World Soil Day  •  EU observers in Banjul  •  IRGC boat claim (CLAIM)",
            font=fnt(XB, 10), fill=(210, 176, 88))
     d.text((22, 970),
-           "ALSO FRI 4 DEC:  Newcastle 2–1 Man Utd  •  Barcelona 2–1 Atlético  •  Ressa testifies  •  Game 9 drawn  •  Taliban deny  •  Modi protests grow",
+           "ALSO FRI 4 DEC:  Ressa testifies  •  Game 9 drawn  •  Taliban deny  •  Modi protests grow  •  WED 2 DEC:  Newcastle 2–1 Man Utd  •  Barcelona 2–1 Atlético",
            font=fnt(XB, 10), fill=(210, 176, 88))
     d.text((22, 988),
            "DATE CHECK — NOT 6 DEC:  Gambia vote 5 Dec  •  Singapore–Malaysia retreat 4–5 Dec  •  Bitcoin <$50k 4 Dec  •  RBI 4 Dec  •  Sarov blast 3 Dec  •  Rajya Sabha 3 Dec  •  Buffett / Caine 1 Dec",
            font=fnt(XS, 10), fill=WHITE)
     d.text((22, 1004),
-           "Sources: IEC Gambia  •  CNA / Levant Files  •  FIDE  •  Reuters  •  CNN / AP  •  CENTCOM  •  WSJ  •  RBI  •  CAF  •  Morning edition, verified 07:25 WIB.",
+           "Sources: IEC Gambia  •  CNA / Levant Files  •  FIDE  •  Reuters  •  CNN / AP  •  CENTCOM  •  WSJ  •  RBI  •  CAF  •  Morning edition, verified 07:42 WIB.",
            font=fnt(XS, 11), fill=(178, 188, 204))
 
 

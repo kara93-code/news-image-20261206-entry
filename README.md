@@ -19,9 +19,10 @@ stories reported this morning (each labelled with its own date and carrying
 its own WHY IT MATTERS line + source tag), a ticker naming 11 more stories,
 and a DATE CHECK strip naming earlier stories with their true dates.
 
-- 28 stories (5 from Sunday 6 Dec + 11 from Saturday 5 Dec + 12 from Friday 4 Dec),
-  12 places pinned, 12 fields (politics, diplomacy, markets, sport, conflict,
-  justice, society, environment, health, education, technology, elections).
+- 28 stories (5 from Sunday 6 Dec + 9 from Saturday 5 Dec + 10 from Friday
+  4 Dec + 4 from Wednesday 2 Dec), 12 places pinned, 12 fields (politics,
+  diplomacy, markets, sport, conflict, justice, society, environment,
+  health, education, technology, elections).
 - 1024x1024 PNG, under the 1 MiB limit.
 - Drawn by code (Pillow, `render.py`, dev only). No photos, no copied art.
 - Entrypoint `main.py` is stdlib-only: it reads `assets/entry.png`,
@@ -78,14 +79,19 @@ follows if verified better.
 | Bitcoin falls below $50,000 (low ~$48,490; Fear & Greed 4/100) | WSJ | OFFICIAL |
 | RBI lifts repo rate to 6% (+50bp from 5.50%; Oct CPI 6.09%; vote 5–1) | RBI announcement | OFFICIAL |
 | Lebanon: grenade + gunfire wound 3 soldiers at Beirut airport patrol | Al Jazeera, 4 Dec | REPORT |
-| Gaza: rain floods refugee tents | Reports, 4 Dec | REPORT |
-| Hakimi & Chawinga named African footballers of the year 2026 | CAF | REPORT |
 | Moscow claims 900+ drones downed | Russian claim | CLAIM |
-| Newcastle 2–1 Man Utd; Barcelona 2–1 Atlético (played 3 Dec night, reported 4 Dec) | Match reports | REPORT |
 | Maria Ressa testifies, Duterte trial day 4 | Reports, 4 Dec | REPORT |
 | Chess Game 9 drawn, Sindarov leads Gukesh 5–3 (41 moves, Geneva) | FIDE / reports | OFFICIAL |
 | Taliban deny erasing women's names from health documents | Reports, 4 Dec | REPORT |
 | Protests grow over Modi poll reforms | Reports, 4 Dec | REPORT |
+
+### Wednesday 2 December 2026 (grid + ticker, labelled WED 2 DEC)
+
+| Story | Source | Status |
+|---|---|---|
+| Gaza: second major storm floods tents — 20,000 tents flooded/damaged, 4,902 families affected (toll announced Thu 3 Dec morning) | Save the Children / Reuters, 2 Dec | REPORT |
+| Hakimi & Chawinga named African footballers of the year 2026 (CAF Awards, Lagos) | CAF / Reuters, 2 Dec | REPORT |
+| Newcastle 2–1 Man Utd; Barcelona 2–1 Atlético (played Wed 2 Dec night, reported 3 Dec) | Match reports | REPORT |
 
 ### Excluded — not 6 December (named in the DATE CHECK strip)
 
